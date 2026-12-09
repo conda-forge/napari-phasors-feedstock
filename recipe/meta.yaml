@@ -26,7 +26,7 @@ requirements:
     - phasorpy >=0.13
     - qtpy
     - pyqt6
-    - fbdfile ==2026.8.30
+    - fbdfile >=2026.8.30
     - sdtfile
     - ptufile
     - tifffile
