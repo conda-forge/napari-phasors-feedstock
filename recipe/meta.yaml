@@ -1,4 +1,4 @@
-{% set version = "0.10.0" %}
+{% set version = "0.10.1" %}
 {% set python_min = "3.12" %}
 
 package:
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/n/napari-phasors/napari_phasors-{{ version }}.tar.gz
-  sha256: 26be5dd27065a88ccbcdea2f1edfd0f3352d1b4f9c3a921ae49e873d73235489
+  sha256: d9598687ec498854f3888c4721a980668224a5aac56ec5b9cceb2129954c9e78
 
 build:
   noarch: python
